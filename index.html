@@ -20,11 +20,25 @@ body{
     padding: 6px;
     border-radius: 3px;
     width: 580px;
-    height: 150px;
+    height: fit-content;
     overflow-x: hidden;
     overflow-y: auto;
     margin-left: auto;
     margin-right: auto;}
+
+.side-text-section{
+background-color:rgb(254, 254, 254);
+border: 6px solid rgb(31, 31, 31);
+border-style: double;
+box-shadow: 0.2px 0.7px 3px 2.2px rgb(0, 0, 0, 0.65);
+padding: 6px;
+border-radius: 3px;
+width: 350px;
+height: fit-content;
+overflow-x: hidden;
+overflow-y: auto;
+margin-left: auto;
+margin-right: auto;}
 
 .sector{
         display: flex;
@@ -66,22 +80,36 @@ body{
     @keyframes colorChangeHover{
         0% {background-color: rgb(223, 138, 52);}
         100% {background-color: rgb(192, 107, 22);}}
-
+.side-sector{
+    display: flex;
+    flex-direction: column;
+    margin-right: auto;
+}
+.full-setup{
+    display: flex;
+    flex-direction: column;
+}
 
 </style>
 </head>
 <body>
 <h6 id="toppart">Surf the web with a friendly face, to guide you along the way!<br>
     Look around and check out our latest updates, or ask for help from our support team!</h6>
+<div class="full-setup">
 <div class="sector">
-<h2>
-</h2>
+<br>
+<div class="side-sector">
+<h4 class="side-text-section">Welcome to U-Serp!</h4>
+</div>
+
 <h4 class="text-section">
 Brought to you by the incredible team at Atlas-Electronics & Safety, 
 we present to you a our newest creation: U.S.E.R.P.E.N.T or U-Serp, for short!
 U-Serp is desk-top AI companion, designed to keep you engaged and safe, while searching
 on the web. Using the latest technologies and with an adaptive learning system to cater to your needs, U-Serp
-will always be there to lend you a helping hand! You can talk to them, ask them questions, set time
+will always be there to lend you a helping hand! You can talk to them, ask them questions, set reminders, manage your
+contacts, and even play games with them! Some even say, they know you better than yourself!<br>
+U-Serp is your new in-home friend; download today and start your safer, more enjoyable, web experience!
 </h4>
 <h4 class="text-section">
 Stuff
@@ -91,6 +119,7 @@ CLICK HERE <br>
 TO GET YOUR<br>
 PURCHASE!
 </h2>
+</div>
 </div>
 
 </body>
