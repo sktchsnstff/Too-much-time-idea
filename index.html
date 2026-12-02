@@ -29,7 +29,7 @@ body{
 .sector{
         display: flex;
         flex-direction: column;
-        gap: 5px;}
+        text-align: center;}
     
 .buyhere{
     background-color:rgb(254, 254, 254);
@@ -45,18 +45,43 @@ body{
     user-select: none;}
 #toppart{
     background-color: rgb(108, 182, 247);
-    
-}
+    color: white;
+    padding: 3px;
+    text-align: center;
+    margin-top: -2px;
+    margin-left: -8px;
+    margin-right: -8px;
+    border-bottom: 2px solid rgb(251, 251, 251);
+    box-shadow: 0.2px 0.7px 3px 2.2px rgb(0, 0, 0, 0.65);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    user-select: none;
+    animation: colorChange 1.5s infinite alternate;}
+    @keyframes colorChange{
+        0% {background-color: rgb(84, 154, 215);}
+        100% {background-color: rgb(58, 122, 200);}}
+#toppart:hover{
+    animation: colorChangeHover 0.5s infinite alternate;}
+    @keyframes colorChangeHover{
+        0% {background-color: rgb(223, 138, 52);}
+        100% {background-color: rgb(192, 107, 22);}}
+
 
 </style>
 </head>
 <body>
-<h4 id="toppart">Here</h4>
+<h6 id="toppart">Surf the web with a friendly face, to guide you along the way!<br>
+    Look around and check out our latest updates, or ask for help from our support team!</h6>
 <div class="sector">
 <h2>
 </h2>
 <h4 class="text-section">
-Stuff
+Brought to you by the incredible team at Atlas-Electronics & Safety, 
+we present to you a our newest creation: U.S.E.R.P.E.N.T or U-Serp, for short!
+U-Serp is desk-top AI companion, designed to keep you engaged and safe, while searching
+on the web. Using the latest technologies and with an adaptive learning system to cater to your needs, U-Serp
+will always be there to lend you a helping hand! You can talk to them, ask them questions, set time
 </h4>
 <h4 class="text-section">
 Stuff
