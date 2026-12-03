@@ -20,6 +20,7 @@ body{
     padding: 6px;
     border-radius: 3px;
     width: 580px;
+    min-width: 580px;
     height: fit-content;
     overflow-x: hidden;
     overflow-y: auto;
@@ -34,14 +35,13 @@ box-shadow: 0.2px 0.7px 3px 2.2px rgb(0, 0, 0, 0.65);
 padding: 6px;
 border-radius: 3px;
 width: 350px;
+min-width: 350px;
 height: fit-content;
 overflow-x: hidden;
-overflow-y: auto;}
-
-.sector{
-        display: flex;
-        flex-direction: column;
-        text-align: center;}
+overflow-y: auto;
+margin-left: auto;
+margin-right: auto;
+}
     
 .buyhere{
     background-color:rgb(254, 254, 254);
@@ -79,15 +79,44 @@ overflow-y: auto;}
         0% {background-color: rgb(223, 138, 52);}
         100% {background-color: rgb(192, 107, 22);}}
 
+#buy-link{
+    text-decoration: none;
+}
+
+.grid-sector{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    gap: 50px;}
+
+.actual-scroll{
+    display: flex;
+    flex-direction: column;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+}
+
 
 </style>
 </head>
 <body>
-<div class="sector">
 <h6 id="toppart">Surf the web with a friendly face, to guide you along the way!<br>
     Look around and check out our latest updates, or ask for help from our support team!</h6>
 <br>
-<h4 class="side-text-section">Welcome to U-Serp!</h4>
+<div class="grid-sector">
+<div class="column">
+<h5 class="side-text-section">Stuff
+</h5>
+<h4 class="side-text-section">Wanna see more of our products?<br>
+Check out our daily newsletter, where you get to see the different branches and 
+products of Atlas-Electronics, now for only $0.99 a month!<br><br>
+CLICK  HERE TO SEE FREE PREVIEW
+</h5>
+</div>
+<div class="actual-scroll">
 <h4 class="text-section">
 Brought to you by the incredible team at Atlas-Electronics & Safety, 
 we present to you a our newest creation: U.S.E.R.P.E.N.T or U-Serp, for short!
@@ -100,11 +129,33 @@ U-Serp is your new in-home friend; download today and start your safer, more enj
 <h4 class="text-section">
 Stuff
 </h4>
-<h2 class="buyhere">
+<h2 class="buyhere"><a id="buy-link"href="buysite.html">
 CLICK HERE <br>
 TO GET YOUR<br>
 PURCHASE!
-</h2>
+</a></h2>
 </div>
-
+<h5 class="side-text-section">(Image)<br>
+    "Fun facts & thrilling activites everyday!"<br><br>
+    U-Serp provides
+    a variety of daily facts to learn about our world, in addition
+    to REVITING GAMES such as Snake Petterz, Slitherin' Samba, and
+    Hungry Reptiles! All of these and more, for only $1.99 + our monthly subscription!<br><br>
+    (Image)<br>
+    "A friendly reminder to keep you on track!"<br><br>
+    U-Serp can set reminders and timers for you, right at your request!
+    Just ask them to set the deadline, and they will work the magic for you!
+    <br><br>
+    (Image)<br>
+    "A guide and online protector!"<br><br>
+    All versions of U-Serp come with Atlas-Electronics FREE anti-virus and security software, to keep you safe!
+    U-Serp is always on the lookout for you!<br><br>
+    (Image)<br>
+    "Someone to talk to, at your worst or best!"<br><br>
+    U-Serp's adaptive learning system allows them to specifically cater to
+    and learn from the user's personality, even across different devices or accounts!
+    He's always learning.
+</h5>
+</div>
+</div>
 </body>
