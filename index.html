@@ -92,12 +92,34 @@ margin-right: auto;
 
 .column{
     display: flex;
-    flex-direction: column;
-}
-a{
-    text-decoration: none;
-}
+    flex-direction: column;}
 
+ a:link{
+        color:rgb(108, 182, 247);
+        text-decoration: none;
+        animation: colorChangelink 1.5s infinite alternate;}
+        @keyframes colorChangelink{
+        0% {color: rgb(84, 154, 215);}
+        100% {color: rgb(58, 122, 200);}}
+    a:visited{
+        color:rgb(108, 182, 247);
+        background-color: transparent;
+        text-decoration: none;
+        animation: colorChangepostlink 1.5s infinite alternate;}
+        @keyframes colorChangepostlink{
+            0%{color: rgb(84, 154, 215)}
+            100%{color: rgb(58, 122, 200)}}
+    a:hover{
+        color: rgb(117, 83, 41);
+        text-decoration: underline;
+        animation: colorChangelinkhover 0.5s infinite alternate;}
+        @keyframes colorChangelinkhover{
+            0% {color:rgb(223, 138, 52);}
+            100% {color:rgb(192, 107, 22);}}
+
+.smallimg{
+    width: 200px;
+}
 
 </style>
 </head>
@@ -107,12 +129,11 @@ a{
 <br>
 <div class="grid-sector">
 <div class="column">
-<h5 class="side-text-section">Stuff
+<h5 class="side-text-section"><img class="smallimg" src="Untitled_Artwork 3.png">
 </h5>
 <h4 class="side-text-section">Wanna see more of our products?<br>
 Check out our daily newsletter, where you get to see the different branches and 
-products of Atlas-Electronics, now for only $0.99 a month!<br><br>
-CLICK  HERE TO SEE FREE PREVIEW
+products of Atlas-Electronics, now for only $0.99 a month!
 </h5>
 </div>
 <div class="actual-scroll">
