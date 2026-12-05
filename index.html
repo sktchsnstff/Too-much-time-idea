@@ -55,6 +55,13 @@ margin-right: auto;
     margin-left: auto;
     margin-right: auto;
     user-select: none;}
+
+.link{
+    animation: colorChangesmalllink 1.5s infinite alternate;}
+        @keyframes colorChangesmalllink{
+        0% {color: rgb(84, 154, 215);}
+        100% {color: rgb(58, 122, 200);}}
+
 #toppart{
     background-color: rgb(108, 182, 247);
     color: white;
@@ -120,21 +127,20 @@ margin-right: auto;
 .smallimg{
     width: 200px;
 }
-
 </style>
 </head>
 <body>
-<h6 id="toppart">Surf the web with a friendly face, to guide you along the way!<br>
+<h6 id="toppart">Explore the web with a friendly face, to guide you along the way!<br>
     Look around and check out our latest updates, or ask for help from our support team!</h6>
 <br>
 <div class="grid-sector">
 <div class="column">
-<h5 class="side-text-section"><img class="smallimg" src="Untitled_Artwork 3.png">
+<h5 class="side-text-section"><img class="smallimg" src="Untitled_Artwork 3.png" draggable="false">
 </h5>
 <h4 class="side-text-section">Wanna see more of our products?<br>
 Check out our daily newsletter, where you get to see the different branches and 
-products of Atlas-Electronics, now for only $0.99 a month!
-</h5>
+products of Atlas-Electronics, now for only $0.99 a month!<br>
+<span class="link"><h3><a>TRY FREE PREVIEW HERE</a></h3></span></h5>
 </div>
 <div class="actual-scroll">
 <h4 class="text-section">
@@ -159,7 +165,7 @@ PURCHASE!
     "Fun facts & thrilling activites everyday!"<br><br>
     U-Serp provides
     a variety of daily facts to learn about our world, in addition
-    to REVITING GAMES such as Snake Petterz, Slitherin' Samba, and
+    to <span class="link"><a>REVITING GAMES</a></span> such as Snake Petterz, Slitherin' Samba, and
     Hungry Reptiles! All of these and more, for only $1.99 + our monthly subscription!<br><br>
     (Image)<br>
     "A friendly reminder to keep you on track!"<br><br>
